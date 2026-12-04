@@ -1,7 +1,7 @@
 {
   "qq_number": "1480899372",
   "group_number": "1039966969",
-  "updated_at": "2026-12-02T10:11:48+00:00",
+  "updated_at": "2026-12-04T06:27:18+00:00",
   "skins": [
     {
       "name": "⊹ꔫ⊹茹♡少女宅⊹ꔫ⊹",
@@ -105,6 +105,13 @@
       "thumb": "猫尾女仆.bdi_py_26_light_thumb.png",
       "full": "猫尾女仆.bdi_py_26_light_thumb.png",
       "file_id": "ff7cc274bd5d1021fb961251ae2d9468"
+    },
+    {
+      "name": "饼の幸运天使兔",
+      "file": "饼の幸运天使兔.bds",
+      "thumb": "饼の幸运天使兔.bds_py_26_light_thumb.png",
+      "full": "饼の幸运天使兔.bds_py_26_light_thumb.png",
+      "file_id": "46db9459ad47523303f44bb8f824bee1"
     }
   ]
 }
